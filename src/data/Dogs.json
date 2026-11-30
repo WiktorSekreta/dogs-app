@@ -1,0 +1,142 @@
+[
+	{
+		"id": 1,
+		"name": "Chihuahua",
+		"weight": 3,
+		"price": 4000,
+		"description": "Bardzo mały, odważny i energiczny pies. Mocno przywiązuje się do właściciela."
+	},
+	{
+		"id": 2,
+		"name": "Yorkshire Terrier",
+		"weight": 4,
+		"price": 3500,
+		"description": "Mały pies o żywym charakterze. Jest inteligentny i bardzo towarzyski."
+	},
+	{
+		"id": 3,
+		"name": "Pomeranian",
+		"weight": 3,
+		"price": 6000,
+		"description": "Puszysty i energiczny pies. Jest odważny, czujny i przyjazny."
+	},
+	{
+		"id": 4,
+		"name": "Maltańczyk",
+		"weight": 4,
+		"price": 5000,
+		"description": "Przyjazny pies rodzinny o łagodnym charakterze. Lubi kontakt z ludźmi."
+	},
+	{
+		"id": 5,
+		"name": "Shih Tzu",
+		"weight": 5,
+		"price": 4500,
+		"description": "Spokojny i przyjazny pies do towarzystwa. Dobrze odnajduje się w mieszkaniu."
+	},
+	{
+		"id": 6,
+		"name": "Beagle",
+		"weight": 9,
+		"price": 4500,
+		"description": "Wesoły i ciekawski pies myśliwski. Ma doskonały węch i potrzebuje ruchu."
+	},
+	{
+		"id": 7,
+		"name": "Cocker Spaniel",
+		"weight": 10,
+		"price": 5000,
+		"description": "Towarzyski i energiczny pies. Lubi zabawę, spacery i kontakt z rodziną."
+	},
+	{
+		"id": 8,
+		"name": "Sznaucer miniaturowy",
+		"weight": 8,
+		"price": 5500,
+		"description": "Inteligentny i czujny pies. Jest aktywny i szybko się uczy."
+	},
+	{
+		"id": 9,
+		"name": "Bulldog francuski",
+		"weight": 10,
+		"price": 7000,
+		"description": "Przyjazny i spokojny pies. Lubi towarzystwo ludzi i krótkie spacery."
+	},
+	{
+		"id": 10,
+		"name": "Cavalier King Charles Spaniel",
+		"weight": 9,
+		"price": 6500,
+		"description": "Łagodny i czuły pies. Jest bardzo towarzyski i przywiązuje się do rodziny."
+	},
+	{
+		"id": 11,
+		"name": "Labrador Retriever",
+		"weight": 30,
+		"price": 5000,
+		"description": "Przyjazny, inteligentny i aktywny pies rodzinny. Lubi wodę i aportowanie."
+	},
+	{
+		"id": 12,
+		"name": "Owczarek niemiecki",
+		"weight": 35,
+		"price": 5500,
+		"description": "Inteligentny i lojalny pies. Często wykorzystywany jako pies pracujący."
+	},
+	{
+		"id": 13,
+		"name": "Golden Retriever",
+		"weight": 32,
+		"price": 6000,
+		"description": "Łagodny i przyjazny pies. Jest inteligentny i świetnie sprawdza się jako pies rodzinny."
+	},
+	{
+		"id": 14,
+		"name": "Rottweiler",
+		"weight": 45,
+		"price": 6500,
+		"description": "Silny i odważny pies. Jest lojalny wobec właściciela i wymaga odpowiedniego szkolenia."
+	},
+	{
+		"id": 15,
+		"name": "Siberian Husky",
+		"weight": 25,
+		"price": 5500,
+		"description": "Aktywny pies zaprzęgowy. Potrzebuje dużo ruchu i zajęcia."
+	},
+	{
+		"id": 16,
+		"name": "Doberman",
+		"weight": 38,
+		"price": 6000,
+		"description": "Atletyczny i inteligentny pies. Jest czujny, energiczny i lojalny."
+	},
+	{
+		"id": 17,
+		"name": "Border Collie",
+		"weight": 20,
+		"price": 5000,
+		"description": "Bardzo inteligentny i aktywny pies. Doskonale sprawdza się w sportach kynologicznych."
+	},
+	{
+		"id": 18,
+		"name": "Akita Inu",
+		"weight": 40,
+		"price": 7000,
+		"description": "Niezależny i spokojny pies. Jest wierny właścicielowi i ma silny charakter."
+	},
+	{
+		"id": 19,
+		"name": "Dalmatyńczyk",
+		"weight": 28,
+		"price": 4500,
+		"description": "Energiczny pies o charakterystycznym cętkowanym umaszczeniu. Lubi aktywność."
+	},
+	{
+		"id": 20,
+		"name": "Pudel miniaturowy",
+		"weight": 6,
+		"price": 5500,
+		"description": "Inteligentny i przyjazny pies. Szybko się uczy i lubi zabawę."
+	}
+]
