@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-
+import { Link, useSearchParams, useOutletContext } from 'react-router-dom';
 import dogsData from '../data/dogs.json';
 import type { Dog } from '../types/Dog';
 import DogCard from '../components/DogCard';
+import type { DogsContextType } from '../layouts/dogsLayout';
 
 const dogs: Dog[] = dogsData;
 
@@ -59,14 +59,14 @@ function sortDogs(list: Dog[], sortOrder: SortOrderType): Dog[] {
 function Dogs() {
 	const [query, setQuery] = useState('');
 	const [searchParams, setSearchParams] = useSearchParams();
-	const [size, setSize] = useState<SizeType>((searchParams.get('size') || 'all') as SizeType);
-	const [sortOrder, setSortOrder] = useState<SortOrderType>((searchParams.get('sort') || '') as SortOrderType);
+	const size = (searchParams.get('size') || 'all') as SizeType;
+	const sortOrder = (searchParams.get('sort') || '') as SortOrderType;
 	const searchedDogs = searchDogs(dogs, query);
 	const filteredDogs = filterDogsBySize(searchedDogs, size);
 	const sortedDogs = sortDogs(filteredDogs, sortOrder);
+	const { favouriteDogs, toggleFavouriteDog } = useOutletContext<DogsContextType>();
 
 	function updateSortOrder(value: SortOrderType) {
-		setSortOrder(value);
 		const newParams = new URLSearchParams(searchParams);
 		if (value) {
 			newParams.set('sort', value);
@@ -77,7 +77,6 @@ function Dogs() {
 	}
 
 	function updateSize(value: SizeType) {
-		setSize(value);
 		const newParams = new URLSearchParams(searchParams);
 		if (value === 'all') {
 			newParams.delete('size');
@@ -90,6 +89,7 @@ function Dogs() {
 	return (
 		<div>
 			<h1>Lista psów</h1>
+			<p>Ulubione psy: {favouriteDogs.length}</p>
 			<input type='text' placeholder='Szukaj rasy...' value={query} onChange={event => setQuery(event.target.value)} />
 			<select value={sortOrder} onChange={event => updateSortOrder(event.target.value as SortOrderType)}>
 				<option value=''>Domyślnie</option>
@@ -111,6 +111,10 @@ function Dogs() {
 					<div key={dog.id}>
 						<DogCard dog={dog} />
 						<Link to={`/dogs/${dog.id}`}>Zobacz szczegóły</Link>
+
+						<button onClick={() => toggleFavouriteDog(dog.id)}>
+							{favouriteDogs.includes(dog.id) ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}
+						</button>
 					</div>
 				))
 			)}
