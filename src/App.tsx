@@ -3,7 +3,6 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
 import Dogs from './pages/Dogs';
 import DogDetails from './pages/DogDetails';
-
 function App() {
 	return (
 		<BrowserRouter>
